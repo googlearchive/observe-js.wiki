@@ -5,28 +5,21 @@
         Open Source Licenses List  - TLDRLegal
     </title>
     
-        <meta name="Description" content="Lookup open source licenses summarized & explained in plain English.">
+<meta name="Description" content="Lookup open source licenses summarized & explained in plain English.">
+<meta name="Keywords" content=" open source license gpl summarized explained explanation software plain english easy lookup simple tldr legal tldrlegal ">
+<meta name="viewport" content="width=device-width, target-densitydpi=device-dpi, initial-scale=.7, maximum-scale=1, user-scalable=yes">
+<link rel="shortcut icon" href="//d1yitojjk0j5gr.cloudfront.net/favicon-f5823ae40a3767601a7fca13b655c4db.ico">
     
-    <meta name="Keywords" content=" open source license gpl summarized explained explanation software plain english easy lookup simple tldr legal tldrlegal ">
-    <meta name="viewport" content="width=device-width, target-densitydpi=device-dpi, initial-scale=.7, maximum-scale=1, user-scalable=yes">
-    <link rel="shortcut icon" href="//d1yitojjk0j5gr.cloudfront.net/favicon-f5823ae40a3767601a7fca13b655c4db.ico">
-    
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/pace-e1ab7378678eb4ad8f893e5ffa526d96.css" />
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/bootstrap.min-796e68280e0723e7ac21e97357423ff4.css" />
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/bootstrap-responsive.min-f889adb0886162aa4ceab5ff6338d888.css" />
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/font-awesome.min-486656f07619e12cd59e393fec398604.css" />
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/animate-bbe717113fde11700cb83ec3d79d9de0.css" />
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/global-92ad1dff7e0e0896fec17d2a8db2d536.css" />
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/theme_default-68b329da9893e34099c7d8ad5cb9c940.css" />
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/page.license-a2a3054eafaeeab66a144d2e7629c339.css" />
-    <!--[if IE 7]>
-      <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/font-awesome-ie7.min-149eedb61546560122d34ad4e4e9cf36.css" />
-    <![endif]-->
-    <link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/nav-9d3ab8bef5c4161ce5698b7c4d465cd1.css" />
-    
-
-
-    <script>
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/pace-e1ab7378678eb4ad8f893e5ffa526d96.css" />
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/bootstrap.min-796e68280e0723e7ac21e97357423ff4.css" />
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/bootstrap-responsive.min-f889adb0886162aa4ceab5ff6338d888.css" />
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/font-awesome.min-486656f07619e12cd59e393fec398604.css" />
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/animate-bbe717113fde11700cb83ec3d79d9de0.css" />
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/global-92ad1dff7e0e0896fec17d2a8db2d536.css" />
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/theme_default-68b329da9893e34099c7d8ad5cb9c940.css" />
+<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/page.license-a2a3054eafaeeab66a144d2e7629c339.css" />
+<![endif]-->
+<script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
       (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
       m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
@@ -34,8 +27,8 @@
 
       ga('create', 'UA-32815666-1', 'auto');
       ga('send', 'pageview');
-    </script>
-    <script>
+</script>
+<script>
         !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
         n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
         n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
@@ -43,15 +36,14 @@
         document,'script','https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', '1898322167094379'); // Insert your pixel ID here.
         fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1898322167094379&ev=PageView&noscript=1"
-    /></noscript>
-    <script type="text/javascript">
+</script>
+<noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1898322167094379&ev=PageView&noscript=1" 
+/></noscript>
+<script type="text/javascript">
         window._csrf = "fUIb6DH6ToiAYN0xMMpiJBCZ";
         window.logged_in = false;
-        
-    </script>
+</script>
 </head>
     <body>
         
@@ -87,10 +79,6 @@
                                 <li><a href="/blog">TLDRLegal Blog</a></li>
                             </ul>
                         </li>
-                        
-                            <li><a href="https://www.facebook.com/TLDRLegal"><i class="icon-facebook"></i></a></li>
-                            <li><a href="https://twitter.com/TLDRLegal"><i class="icon-twitter"></i></a></li>
-                            <li><a href="/account/register/"><b>Sign Up</b></a></li>
                             <li class="dropdown">
                                 <a id="btn-login" class="hidden-phone" href="/account/login/" data-toggle="dropdown"><b>Log In <i class="icon-caret-down"></i></b></a>
                                 <a class="visible-phone" href="/account/login"><b>Log In</b></a>
@@ -107,7 +95,6 @@
                                                 <a href="/account/register">need an account</a>?
                                             </small>
                                             <hr/>
-                                            <a class="btn-login-facebook" href="/account/login/facebook?next=/licenses/tags/Open%20Source"><i class="icon-facebook"></i> Log in with <b>Facebook</b></a>
 <a class="btn-login-google" href="/account/login/google?next=/licenses/tags/Open%20Source"><i class="icon-google-plus"></i> Log in with <b>Google</b></a>
                                         </form>
                                     </li>
@@ -206,12 +193,6 @@
                             <a href="/license/mozilla-public-license-2.0-(mpl-2)"><b>Mozilla Public License 2.0 (MPL-2.0)</b></a> <i>(52339)</i>
                             <p class="subtitle"><b>Code License</b> managed by <a href="/users/kevin">kevin</a></p>
                         </li>
-                    
-                        <li>
-                            <a href="/license/microsoft-public-license-(ms-pl)"><b>Microsoft Public License (Ms-PL)</b></a> <i>(28835)</i>
-                            <p class="subtitle"><b>Code License</b> managed by <a href="/users/kevin">kevin</a></p>
-                        </li>
-                    
                         <li>
                             <a href="/license/eclipse-public-license-1.0-(epl-1.0)"><b>Eclipse Public License 1.0 (EPL-1.0)</b></a> <i>(24838)</i>
                             <p class="subtitle"><b>Code License</b> managed by <a href="/users/kevin">kevin</a></p>
@@ -406,32 +387,18 @@
                             </ul>
                         </div>
                         <div class="span3 hidden-phone">
-                            <ul class="nav nav-list">
-                                <li class="nav-header">COMMUNITY HUB</li>
-                                <li><a href="/verified">Verified Content</a></li>
-                                <li><a href="/stats">Community Stats</a></li>
-                                <li><a href="mailto:kevin@tldrlegal.com">Become a Sponsor</a></li>
-                            </ul>
                         </div>
                         <div class="span3 hidden-phone">
                             <ul class="nav nav-list">
                                 <li class="nav-header">LEGAL AND TERMS</li>
-                                <li><a href="https://tldrlegal.com/license/tldrlegal-terms-of-service#fulltext">Terms of Service</a></li>
                                 <li><a href="/pages/legal">Privacy Policy</a></li>
                                 <li><a href="/pages/legal">Disclaimers</a></li>
                             </ul>
                         </div>
                         <div class="span3 hidden-phone">
-                            <ul class="nav nav-list">
-                                <li class="nav-header">SOCIAL NETWORKS AND CONTACT</li>
-                                <li><a href="https://www.facebook.com/TLDRLegal">Facebook</a></li>
-                                <li><a href="https://twitter.com/TLDRLegal">Twitter</a></li>
-                                <li><a href="mailto:kevin@tldrlegal.com">Contact Us</a></li>
-                            </ul>
                         </div>
                     </div>
                     <div id="copy"><br>
-                        <center>Copyright © 2012-2017 FOSSA, Inc. All rights reserved. <br/>Built with <i class="icon-heart"></i> by <a href="http://www.twitter.com/kevinverse">@kevinverse</a></center>
                     </div>
                 </div>
             </div>
@@ -458,89 +425,8 @@
             </div>
           </form>
         </script>
-
         <script id="comment-module-template" type="text/x-handlebars-template">
-            <div class="comment-module">
-              {{#unless nested}}
-                <h3 class="nomargin-v">
-                    Comments
-                    <span class="pull-right">
-                        <div class="btn-group">
-                            <a class="btn dropdown-toggle" data-toggle="dropdown">{{sortMode}} <i class="icon-caret-down"></i></a>
-                            <ul class="dropdown-menu" role="menu">
-                                {{#each sortModes}}
-                                    <li {{#is @key ../sortMode}}class="active"{{/is}}><a data-sort="{{@key}}">{{@key}}</a></li>
-                                {{/each}}
-                            </ul>
-                        </div>
-                        <!--<a class="btn" data-toggle="tooltip" title="" data-original-title="Follow This Discussion"><i class="icon-heart"></i></a>-->
-                    </span>
-                </h3>
-              {{/unless}}
-              <br class="clear"/>
-              {{#if replying}}
-                  <form class="comment-box">
-                    <img class="comment-avatar" src="//www.gravatar.com/avatar/{{user.gravatar}}?s=50&d=identicon">
-                    <div class="comment-input">
-                      <textarea name="comment-text" style="display:block;" placeholder="What are your thoughts?" {{#if posting}}disabled{{/if}}></textarea>
-                    </div>
-                    <div class="text-right">
-                        <input type="submit" class="btn" value="Post Comment" {{#if posting}}disabled{{/if}} />
-                    </div>
-                  </form>
-              {{/if}}
-              {{#unless user}}
-                <div class="alert alert-success"><a href="/account/login">Login</a> or <a href="/account/register">Register</a> to post a commment.</div>
-              {{/unless}}
-              <ul class="list-clean {{#if loading}}faded{{/if}}">
-                {{#unless comments.length}}
-                    <div class="alert alert-info">No comments yet, be the first.</div>
-                {{/unless}}
-                {{#each comments}}
-                    <li class="comment-box">
-                      <img class="comment-avatar" src="//www.gravatar.com/avatar/{{user.gravatar}}?s=50&d=identicon">
-                      <div class="comment-body">
-                        <a href="/users/{{user.username}}">{{user.username}}</a> - {{timeago posted}}
-                        <p>{{ text }}</p>
-                        <ul class="comment-actions">
-                          <li>
-                            <a class="btn-vote-up" data-comment="{{_id}}">{{ default votes.up 0 }} <i class="icon-thumbs-up"></i></a>
-                            <a class="btn-vote-down" data-comment="{{_id}}">{{ default votes.down 0 }} <i class="icon-thumbs-down"></i></a>
-                          </li>
-                          <li><a class="btn-view-replies" data-comment="{{_id}}">{{#if load_children}}Hide{{else}}Show{{/if}} Replies</a></li>
-                          {{#if ../user}}<li><a class="btn-add-replies" data-comment="{{_id}}">Reply</a></li>{{/if}}
-                          {{#and ../show_parent_links href}}
-                            <li><a href="{{href}}">View Discussion</a></li>
-                          {{/and}}
-                        </ul>
-                        {{#if load_children}}
-                            <div class="comment-children" data-parent={{ _id }}>
-                                Loading replies...
-                            </div>
-                        {{/if}}
-                      </div>
-                    </li>
-                {{/each}}
-              </ul>
-              
-            </div>
         </script>
-
-        <script id="license-li-partial-template" type="text/x-handlebars-template">
-            <li data-id="{{id}}">
-                <a href="/license/{{ slug }}"><b>{{ title }}</b></a>
-                <span class="license-stat">{{views}} <i class="icon-eye-open"></i></span>
-                <span class="license-stat">{{followers}} <i class="icon-heart"></i></span>
-                <p class="subtitle nomargin-v"><b>{{type.name}}</b> managed by <a href='/users/{{manager.username}}'>{{manager.username}}</a></p>
-            </li>
-        </script>
-
-        <script id="license-preview-template" type="text/x-handlebars-template">
-            {{#if select_el}}
-                <p style="background: red;">asdad</p>
-            {{/if}}
-        </script>
-
         <script id="reverse-search-modal-template" type="text/x-handlebars-template">
             <form id="reverse-search-modal" class="modal form-horizontal fade">
                 <div class="modal-dialog">
@@ -609,18 +495,5 @@
             var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(uv, s);
           })();
         </script>
-    
-
-        
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/lib/pace-468a7a9981d90b6c817a28dd7bd07a02.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/lib/jquery.min-841dc30647f93349b7d8ef61deebe411.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/lib/jquery.debounce-97669983f6540f2badeef6ab07e5b637.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/lib/bootstrap.min-d700a93337122b390b90bbfe21e64f71.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/lib/bootstrapgrowl.min-068eda33562dab3614f1e817ebd774eb.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/lib/handlebars-63da0a58c0e0a758612a05626d2dd8eb.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/lib/swag.min-f4d7e1889416a9e732248a8ed11d8946.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/base-d99eb99ab34c634f50889da903ed7406.js"></script>
-  <script type="text/javascript" src="//d1yitojjk0j5gr.cloudfront.net/js/searchbar-e9fda2a0f8830c5cc2eadc934f9a2740.js"></script>
-    
    </body>
 </html>
