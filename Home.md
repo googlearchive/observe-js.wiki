@@ -4,10 +4,15 @@
   <title>
     <div>
         <a src="https://github.com/googlearchive/observe-js/wiki/Home/_preview.html"> Open Source Licenses List.</a>
-    </div>
-  </title>
- </head>
+   </div>
+ </title>
+</head>
 <body>
-    <title><div><a href="Open Source Licenses List."></a></div></title>
+  <title>
+    <div>
+      <a src="https://github.com/googlearchive/observe-js/wiki/Home/_preview.html"> Open Source Licenses List.</a>
+   </div>
+ </title>
 </body>
 </html>
+
