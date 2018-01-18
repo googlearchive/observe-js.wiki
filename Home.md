@@ -3,7 +3,7 @@
 <head>
   <title>
     <div>
-        <a src="https://github.com/googlearchive/observe-js/wiki/Home/_preview.html"> href="Open Source Licenses List."</a>
+        <a src="https://github.com/googlearchive/observe-js/wiki/Home/_preview.html"> printf="Open Source Licenses List."</a>
     </div>
   </title>
  </head>
