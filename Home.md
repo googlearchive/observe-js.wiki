@@ -1,11 +1,9 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-    <title>
-        Open Source Licenses List. </title>
+    <title><div><a href="Open Source Licenses List."></a></div></title>
  </head>
 <body>
-    <title>
-        Open Source Licenses List. </title>
+    <title><div><a href="Open Source Licenses List."></a></div></title>
 </body>
 </html>
