@@ -7,46 +7,7 @@
     
 <meta name="Description" content="Lookup open source licenses summarized & explained in plain English.">
 <meta name="Keywords" content=" open source license gpl summarized explained explanation software plain english easy lookup simple tldr legal tldrlegal ">
-<meta name="viewport" content="width=device-width, target-densitydpi=device-dpi, initial-scale=.7, maximum-scale=1, user-scalable=yes">
-<link rel="shortcut icon" href="//d1yitojjk0j5gr.cloudfront.net/favicon-f5823ae40a3767601a7fca13b655c4db.ico">
-    
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/pace-e1ab7378678eb4ad8f893e5ffa526d96.css" />
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/bootstrap.min-796e68280e0723e7ac21e97357423ff4.css" />
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/bootstrap-responsive.min-f889adb0886162aa4ceab5ff6338d888.css" />
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/font-awesome.min-486656f07619e12cd59e393fec398604.css" />
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/lib/animate-bbe717113fde11700cb83ec3d79d9de0.css" />
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/global-92ad1dff7e0e0896fec17d2a8db2d536.css" />
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/theme_default-68b329da9893e34099c7d8ad5cb9c940.css" />
-<link rel="stylesheet" type="text/css" href="//d1yitojjk0j5gr.cloudfront.net/css/page.license-a2a3054eafaeeab66a144d2e7629c339.css" />
-<![endif]-->
-<script>
-      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-      })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
 
-      ga('create', 'UA-32815666-1', 'auto');
-      ga('send', 'pageview');
-</script>
-<script>
-        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-        document,'script','https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '1898322167094379'); // Insert your pixel ID here.
-        fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1898322167094379&ev=PageView&noscript=1" 
-/></noscript>
-<script type="text/javascript">
-        window._csrf = "fUIb6DH6ToiAYN0xMMpiJBCZ";
-        window.logged_in = false;
-</script>
-</head>
-    <body>
-        
     <div id="page-wrapper">
         <div id="page-wrapper-inner">
             
